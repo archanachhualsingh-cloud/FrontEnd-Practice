@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Action attribute,&name and value property</title>
+</head>
+<body>
+    <!--Action attribute defines the URL link of the server where tour data goes after submitting the form-->
+    <form action="/contact-me" >
+        Username:<input type="text" placeholder="Enter username" required><br>
+        Password:<input  type="password" >
+        <input type="submit">
+        Father's name:<input type="text" placeholder="Enter Father's name" name="Father's name" value="Shyam">
+        <!--1.name attribut is like identifier of a variable in java it means the value you are going to give input to this field is identified as father's name , it is requied for backend server to distingise between other types of text inputs(like usename, Mother's name,your name)
+        2.value attribute is like default input value if you don't give any value it will consider the value by defult defined in it-->
+    </form>
+</body>
+</html>
